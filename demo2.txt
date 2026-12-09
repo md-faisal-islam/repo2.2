@@ -2,5 +2,5 @@ This is demo2 which is created by using touch demo2.txt
 This change for understanding how to git track the change of commited file.
 
 
-This change start from after creating feature branch.
 
+main branch
